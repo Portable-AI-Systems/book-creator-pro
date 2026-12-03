@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "publish": true,
+  "slug": "book-creator-pro",
+  "name": "Book Creator Pro",
+  "subtitle": "Write Complete Practical How-To Books",
+  "description": "Plan, write and revise structured practical books.",
+  "status": "candidate-private",
+  "presentation": {
+    "audience": "Authors, educators and independent publishers preparing practical books.",
+    "features": [
+      "Define the intended reader and learning outcome.",
+      "Organize chapters into a coherent outline.",
+      "Develop and revise practical instructional content."
+    ],
+    "workflow": [
+      "Define the book brief and reader.",
+      "Plan the outline and chapter objectives.",
+      "Draft and review the manuscript."
+    ],
+    "outputs": [
+      "Book brief",
+      "Chapter outline",
+      "Structured manuscript drafts"
+    ]
+  },
+  "download": {
+    "access": "private",
+    "filename": "Book-Creator-Pro-2.0.0-candidate.1.zip",
+    "path": "DOWNLOAD/Book-Creator-Pro-2.0.0-candidate.1.zip"
+  }
+}
