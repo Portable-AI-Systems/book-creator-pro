@@ -1,0 +1,21 @@
+{
+  "schema_version": 2,
+  "slug": "book-creator-pro",
+  "name": "Book Creator Pro",
+  "version": "2.0.0-candidate.1",
+  "status": "candidate",
+  "language": "en",
+  "entrypoint": "START.md",
+  "controller": "MASTER.md",
+  "engine": "PORTABLE/MASTER.md",
+  "engine_version": "1.0.1",
+  "skill": "SKILL.md",
+  "setup": "SETUP/WIZARD.md",
+  "cover": "ASSETS/COVER.svg",
+  "archive": "DOWNLOAD/Book-Creator-Pro-2.0.0-candidate.1.zip",
+  "source_revision": "d40519ed3a309979b901012d449d7cb0565ecf41",
+  "rights": "Personal, non-commercial use only; redistribution rights unverified.",
+  "author": "Emanuele BDC",
+  "dependencies": [],
+  "independent_host_tests": false
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "product",
+    "package_version",
+    "editorial_state",
+    "drafts"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "product": {
+      "const": "book-creator-pro"
+    },
+    "package_version": {
+      "type": "string"
+    },
+    "editorial_state": {
+      "type": "object",
+      "description": "Actual approved topic, language, audience, outcome, questions, style, outline, feedback, chapter status and next action."
+    },
+    "drafts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "User-owned draft references; not a substitute for draft files."
+    }
+  }
+}

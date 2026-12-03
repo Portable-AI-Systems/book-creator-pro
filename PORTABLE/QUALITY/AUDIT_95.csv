@@ -1,0 +1,96 @@
+id,control,applicable,status,evidence,severity,correction_or_next_action
+1,Real objective,yes,PASS,MASTER 1–3 implements how-to book workflow.,none,None required in stated static/structural scope.
+2,Primary request,yes,PASS,Two separate archives and product sheet are produced by packaging checks.,none,None required in stated static/structural scope.
+3,Audience,yes,PASS,Root README purpose identifies intended users and limits.,none,None required in stated static/structural scope.
+4,Use case,yes,PASS,MASTER 1 and 3 focus on practical guides.,none,None required in stated static/structural scope.
+5,Explicit requirements,yes,PASS,Source map covers all 13 editorial steps and credit.,none,None required in stated static/structural scope.
+6,Material implicit constraints,yes,PASS,MASTER 4 declares host limitations and no publishing.,none,None required in stated static/structural scope.
+7,Required content,yes,PASS,Required runtime paths checked by packaging script.,none,None required in stated static/structural scope.
+8,Prohibited content,yes,PASS,Only text and CSV packaged; icon omitted.,none,None required in stated static/structural scope.
+9,Later decisions,yes,PASS,Emanuele BDC and email in both READMEs and MASTER.,none,None required in stated static/structural scope.
+10,Prior instructions,yes,PASS,"Original license and 11 titles, 1000-word minimum retained.",none,None required in stated static/structural scope.
+11,Promised deliverables,yes,PASS,Delivery and standalone archives checked; save not claimed.,none,None required in stated static/structural scope.
+12,Scope,yes,PASS,"No covers, web app or external publishing added.",none,None required in stated static/structural scope.
+13,Requirement evidence,yes,PASS,QA source mapping and fixtures B01–B14.,none,None required in stated static/structural scope.
+14,Instruction precedence,yes,PASS,MASTER 4 explicitly respects host rules and treats source as data.,none,None required in stated static/structural scope.
+15,Actual conflicts,yes,PASS,Approved English default reconciles Italian source; language selectable.,none,None required in stated static/structural scope.
+16,Substantive implementation,yes,PASS,MASTER 3 provides concrete sequential operating rules.,none,None required in stated static/structural scope.
+17,Language,yes,PASS,English instructions and docs; proper names and manuscript selection documented.,none,None required in stated static/structural scope.
+18,Tone,yes,PASS,README and MASTER use direct editorial language.,none,None required in stated static/structural scope.
+19,Structure,yes,PASS,Factory-required archive layout verified.,none,None required in stated static/structural scope.
+20,Order,yes,PASS,"MASTER 3 follows brief, goal, titles, outline, drafting, revision.",none,None required in stated static/structural scope.
+21,Format,yes,PASS,UTF-8 Markdown and CSV decoded by packaging script.,none,None required in stated static/structural scope.
+22,Limits,yes,PARTIAL,1000-word requirement specified; independent execution B06 pending.,medium,Run independent fixtures or verify outstanding item before validated release.
+23,Missing sections,yes,PASS,Root README covers all 11 required topics by static review.,none,None required in stated static/structural scope.
+24,Missing details,yes,PASS,"Source map covers activation, workflow, restrictions and provenance.",none,None required in stated static/structural scope.
+25,Incomplete steps,yes,PARTIAL,Packaging complete; independent execution and repository save pending.,medium,Run independent fixtures or verify outstanding item before validated release.
+26,Placeholders,yes,PASS,"Product-specific title, version, contact and paths supplied.",none,None required in stated static/structural scope.
+27,Skipped steps,yes,PASS,"Concept approval recorded, build and QA performed; save gated.",none,None required in stated static/structural scope.
+28,Promised outputs,yes,PASS,Output archive and README paths checked; no save claim.,none,None required in stated static/structural scope.
+29,Uniform coverage,yes,PASS,Runtime and product sheet share candidate status and language rules.,none,None required in stated static/structural scope.
+30,Autonomy,yes,UNVERIFIABLE,Independent end-to-end fixture execution pending.,medium,Run independent fixtures or verify outstanding item before validated release.
+31,Facts,yes,PASS,Source metadata and license transcribed; unsupported speed claim excluded.,none,None required in stated static/structural scope.
+32,Names,yes,PASS,Book Creator Pro and requested credit consistent with source map.,none,None required in stated static/structural scope.
+33,Dates,no,N/A,No dated factual assertions needed for runtime.,none,None required in stated static/structural scope.
+34,Chronology,yes,PASS,MASTER 3 sequence places outline before drafting and assembly after revision.,none,None required in stated static/structural scope.
+35,Quotations,yes,PASS,Original English disclaimer preserved verbatim in MASTER and root README.,none,None required in stated static/structural scope.
+36,Calculations,no,N/A,No quantitative calculation delivered; counts validated separately.,none,None required in stated static/structural scope.
+37,Formulas,no,N/A,No formulas in product.,none,None required in stated static/structural scope.
+38,Units,no,N/A,No unit conversions in product.,none,None required in stated static/structural scope.
+39,Statistics,yes,PASS,No invented search volumes or performance statistics.,none,None required in stated static/structural scope.
+40,Links,yes,PARTIAL,"Local QA links verified; original attribution and mailto retained, delivery of email not tested.",medium,Run independent fixtures or verify outstanding item before validated release.
+41,Technical claims,yes,PASS,Runtime explicitly conditional on host tools; no universal certification.,none,None required in stated static/structural scope.
+42,Attribution,yes,PASS,Manifest author GPT Creator and source EmaF205 documented; new credit specified by user.,none,None required in stated static/structural scope.
+43,Source fidelity,yes,PASS,"QA maps 13 steps, startup, disclaimer and protective intent.",none,None required in stated static/structural scope.
+44,Source terminology,yes,PASS,START and expand preserved literally.,none,None required in stated static/structural scope.
+45,Source vs inference,yes,PASS,"QA identifies adaptations, English change and source metadata.",none,None required in stated static/structural scope.
+46,No invention,yes,PASS,"No knowledge base, license grant or independent test invented.",none,None required in stated static/structural scope.
+47,Appropriate sources,yes,PASS,All four source text entries inspected; Factory instructions loaded.,none,None required in stated static/structural scope.
+48,Freshness,no,N/A,No time-sensitive research required to convert supplied source.,none,None required in stated static/structural scope.
+49,Verifiability,yes,PASS,Source hash and file/section map documented.,none,None required in stated static/structural scope.
+50,Evidence limits,yes,PASS,QA states static versus executed structural versus pending behavioral evidence.,none,None required in stated static/structural scope.
+51,Contradictions,yes,PASS,English default and selectable manuscript language consistent.,none,None required in stated static/structural scope.
+52,Conclusions,yes,PASS,Candidate verdict reflects pending tests.,none,None required in stated static/structural scope.
+53,Causality,yes,PASS,No unsupported causal performance claims.,none,None required in stated static/structural scope.
+54,Definitions,yes,PASS,"Guide, chapter, partial and runtime used consistently.",none,None required in stated static/structural scope.
+55,Logical duplication,yes,PASS,Root buyer guide and runtime guide have distinct functions.,none,None required in stated static/structural scope.
+56,Compatible recommendations,yes,PASS,Upload runtime ZIP or extract MASTER; both compatible.,none,None required in stated static/structural scope.
+57,Assumptions,yes,PASS,Compatible instruction-following host and private use explicit.,none,None required in stated static/structural scope.
+58,Exceptions,yes,PASS,"Output limits, missing counter, archive access and context recovery covered.",none,None required in stated static/structural scope.
+59,Hierarchy,yes,PASS,MASTER numbered sections distinguish workflow and quality rules.,none,None required in stated static/structural scope.
+60,Readability,yes,PASS,"README uses concise sections, tables and concrete examples.",none,None required in stated static/structural scope.
+61,Formal consistency,yes,PASS,Version 1.0.0 and candidate labels consistent.,none,None required in stated static/structural scope.
+62,Tables and lists,yes,PASS,Source map and capability tables use stable columns.,none,None required in stated static/structural scope.
+63,Copy readiness,yes,PASS,README supplies copy-ready activation and example prompts.,none,None required in stated static/structural scope.
+64,Medium fit,yes,PASS,Text-based portable Markdown requires no installation for core workflow.,none,None required in stated static/structural scope.
+65,File requirements,yes,PASS,"ZIP structure, CRC and UTF-8 verified by script.",none,None required in stated static/structural scope.
+66,Accessibility,yes,PASS,"Plain text Markdown, descriptive headings and no image-only content.",none,None required in stated static/structural scope.
+67,Fluff,yes,PASS,No promotional speed guarantee or testimonials.,none,None required in stated static/structural scope.
+68,Repetition,yes,PASS,Runtime guide brief; root sheet comprehensive; necessary license repeated.,none,None required in stated static/structural scope.
+69,Vagueness,yes,PASS,"Exact input fields, 11 titles, minimum word count and commands explicit.",none,None required in stated static/structural scope.
+70,Empty claims,yes,PASS,Host-dependent functions and pending tests disclosed.,none,None required in stated static/structural scope.
+71,Generic language,yes,PASS,"Book-specific outcome, chapter, title and expansion instructions.",none,None required in stated static/structural scope.
+72,Robotic wording,yes,PASS,Static editorial review of documentation for direct phrasing.,none,None required in stated static/structural scope.
+73,Transitions,yes,PASS,Workflow steps explicitly connect outline to chapters and assembly.,none,None required in stated static/structural scope.
+74,User voice,yes,PASS,English product and requested contact reflected.,none,None required in stated static/structural scope.
+75,Immediate use,yes,PARTIAL,Manual activation instructions provided; host behavior untested.,medium,Run independent fixtures or verify outstanding item before validated release.
+76,Operational instructions,yes,PASS,START and MASTER define triggers and fallback.,none,None required in stated static/structural scope.
+77,Operational ambiguity,yes,PASS,expand targets current or most recent content; missing target handled.,none,None required in stated static/structural scope.
+78,Practical value,yes,UNVERIFIABLE,Independent user/runtime effectiveness not observed.,medium,Run independent fixtures or verify outstanding item before validated release.
+79,Efficiency,yes,PASS,No mandatory tools or extra runtime files; reuse supplied brief.,none,None required in stated static/structural scope.
+80,Usage risks,yes,PASS,"License, sensitive uploads, context and conditional tools disclosed.",none,None required in stated static/structural scope.
+81,Forgotten instruction,yes,PASS,QA maps all source workflow steps and one-time credit.,none,None required in stated static/structural scope.
+82,Modification regression,yes,PASS,"After correction, credit and expand wording checked in MASTER.",none,None required in stated static/structural scope.
+83,Plausible wrong numbers,yes,PASS,"11 questions, 1000 words and 95 audit IDs grounded; actual chapter lengths pending.",none,None required in stated static/structural scope.
+84,Apparent completeness,yes,PASS,Product sheet describes actual files; runtime tests marked pending.,none,None required in stated static/structural scope.
+85,Style vs substance,yes,PASS,No visual assets; substantive workflow supplied.,none,None required in stated static/structural scope.
+86,False verification,yes,PASS,QA explicitly distinguishes structural checks and pending behavior.,none,None required in stated static/structural scope.
+87,Excess certainty,yes,PASS,Candidate status and no universal certification.,none,None required in stated static/structural scope.
+88,Source conflicts,yes,PASS,English conversion approved and documented; original license retained.,none,None required in stated static/structural scope.
+89,Scope creep,yes,PASS,No additional commercial assets or integrations.,none,None required in stated static/structural scope.
+90,Material edge case,yes,PARTIAL,"B04, B08–B10, B13–B14 specified; behavioral tests pending.",medium,Run independent fixtures or verify outstanding item before validated release.
+91,Direct correction,yes,PASS,MASTER credit and expand invitation revised before packaging.,none,None required in stated static/structural scope.
+92,Regression check,yes,PASS,Packaging script checks all final runtime bytes and required credit/license.,none,None required in stated static/structural scope.
+93,Second audit,yes,PASS,Distinct static review documented in QA; not independent.,none,None required in stated static/structural scope.
+94,Unverifiable gate,yes,PASS,Independent host and rights limits clearly disclosed.,none,None required in stated static/structural scope.
+95,Final usability gate,yes,PARTIAL,Structurally packaged private-use candidate; behavioral validation pending.,medium,Run independent fixtures or verify outstanding item before validated release.

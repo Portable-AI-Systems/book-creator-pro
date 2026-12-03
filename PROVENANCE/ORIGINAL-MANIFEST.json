@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "slug": "book-creator-pro",
+  "name": "Book Creator Pro",
+  "version": "1.0.1",
+  "language": "en",
+  "status": "candidate",
+  "entrypoint": "START.md",
+  "master": "PORTABLE/MASTER.md",
+  "product_sheet": "README.md",
+  "qa_report": "PORTABLE/QUALITY/QA_REPORT.md",
+  "audit": "PORTABLE/QUALITY/AUDIT_95.csv",
+  "author": "Emanuele BDC",
+  "contact": "emagumroad@gmail.com",
+  "source": {
+    "description": "[Italiano] Book Creator Pro by EmaF205, 0.3.1+bundle.f00f7fbcdb5766230dda5cd2bf754f20",
+    "sha256": "0c505445f3a1214a0658c869ee59d50bcaf44bec06e7dbfa1d982fb522e88e1e",
+    "rights": "Personal, non-commercial use only; redistribution rights unverified."
+  },
+  "dependencies": [],
+  "language_exceptions": [
+    "Original proper names, identifiers and attribution; user-selected manuscript language."
+  ],
+  "limitations": [
+    "Independent runtime tests pending.",
+    "No automatic publishing or guaranteed SEO results.",
+    "Research, counting and export are host-dependent."
+  ],
+  "activation": {
+    "standard": "drag-drop-start-1",
+    "runtime_entrypoint": "PORTABLE/START.md",
+    "archive": "DRAG N DROP/Book Creator Pro - Write Complete Practical How-To Books.zip",
+    "auto_start": true,
+    "clean_start": "operational-context-only",
+    "first_action": "Display the existing one-time credit and disclaimer, then ask for missing topic, book language and audience directly (the original START intake); do not ask the user to type START.",
+    "host_conditional": true
+  },
+  "display_title": "Book Creator Pro — Write Complete Practical How-To Books",
+  "storage_name": "Book Creator Pro - Write Complete Practical How-To Books",
+  "packaging_revision": "2026-12-02-full-title"
+}
